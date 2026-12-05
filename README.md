@@ -127,6 +127,17 @@ codex plugin add kami@kami
 
 Claude Code 會自動更新；Codex 跑 `codex plugin marketplace upgrade`。只有 `.claude-plugin/plugin.json` 的版本號變了才會更新。
 
+**另一個外掛：女媧（台灣版）**
+
+把人物或主題的思考方式蒸餾成可執行的 Skill，和 `kami` 分開安裝、分開移除，互不影響：
+
+```
+claude plugin install nuwa-tw@kami
+claude plugin uninstall nuwa-tw@kami
+```
+
+說明見 [plugins/nuwa-tw](plugins/nuwa-tw/skills/nuwa-tw/README.md)。
+
 <details>
 <summary><b>不用 plugin 的裝法</b></summary>
 
