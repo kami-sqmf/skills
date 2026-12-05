@@ -1,6 +1,6 @@
 ---
 name: to-batches
-description: Break a plan into ordered batches of tracer-bullet tickets, each declaring the tickets that block it, written to docs/plans/<feature>/tickets/ (or a real tracker if the project uses one). Use when the user types /to-batches or says "拆批次", "拆工單", "排順序".
+description: Break a plan into ordered batches of tracer-bullet tickets, each declaring the tickets that block it, written to docs/plans/{feature}/tickets/ (or a real tracker if the project uses one). Use when the user types /to-batches or says "拆批次", "拆工單", "排順序".
 disable-model-invocation: true
 ---
 
