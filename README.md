@@ -129,6 +129,8 @@ Claude Code 會自動更新；Codex 跑 `codex plugin marketplace upgrade`。只
 
 **另一個外掛：女媧（台灣版）**
 
+<img src="plugins/nuwa-tw/skills/nuwa-tw/assets/icon.svg" width="48" alt="nuwa-tw">
+
 把人物或主題的思考方式蒸餾成可執行的 Skill，和 `kami` 分開安裝、分開移除，互不影響：
 
 ```

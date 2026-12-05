@@ -48,5 +48,12 @@
     "./skills/productivity/writing-shape",
     "./skills/personal/chinese-documentation",
     "./skills/personal/codex-subagents"
-  ]
+  ],
+  "logo": "./assets/logo.png",
+  "interface": {
+    "displayName": "kami",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/icon.png",
+    "brandColor": "#46602f"
+  }
 }
