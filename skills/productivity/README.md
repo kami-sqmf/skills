@@ -16,6 +16,7 @@
 ## Model-invoked
 
 - **[brainstorm](./brainstorm/SKILL.md)**: Generate genuinely different, project-grounded ideas, then let the user pick which to pursue.
+- **[design-critique](./design-critique/SKILL.md)**: Critique a web page, screenshot, deck, poster or Canva design across five dimensions, then pick fixes on a question card.
 - **[explain](./explain/SKILL.md)**: Explain in depth how something works or why a design is the way it is, without changing anything.
 - **[grilling](./grilling/SKILL.md)**: Interview the user about a plan, decision, or idea until every branch of the design tree is resolved, asking only the decisions that are theirs, through question cards.
 - **[writing-for-agents](./writing-for-agents/SKILL.md)**: Writing documents for agents.

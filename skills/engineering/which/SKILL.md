@@ -24,6 +24,7 @@ Around the main road:
 
 - **`brainstorm`**: genuinely different ideas from several angles, picked on a card. Feeds research.
 - **`explain`**: in-depth explanation of how something works or why it's designed that way; draws diagrams on request. Changes nothing.
+- **`design-critique`**: feedback on a page, screenshot, deck, poster or Canva design across five dimensions; ends with a card to pick which fixes to make.
 - **`prototype`**: a throwaway program for a design question that talk can't settle (state logic, or a UI you have to see).
 - **`/wayfinder`**: for an effort too big and foggy for one session. Charts decision tickets and resolves them one by one, then hands off to `/to-plan`.
 - **`/to-questionnaire`**: when the missing answer is in someone else's head; writes them a questionnaire.

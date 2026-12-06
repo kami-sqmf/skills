@@ -8,7 +8,7 @@
 
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-d97757)](#安裝)
 [![Codex](https://img.shields.io/badge/Codex-plugin-000000)](#安裝)
-[![Skills](https://img.shields.io/badge/skills-34-46602f)](#指令一覽)
+[![Skills](https://img.shields.io/badge/skills-35-46602f)](#指令一覽)
 [![繁體中文](https://img.shields.io/badge/語言-繁體中文-a7c283)](global/CLAUDE.md)
 [![License](https://img.shields.io/badge/license-MIT-73482a)](LICENSE)
 
@@ -150,7 +150,7 @@ claude plugin uninstall nuwa-tw@kami
 ## 指令一覽
 
 <details>
-<summary><b>34 個 skill</b></summary>
+<summary><b>35 個 skill</b></summary>
 
 | 類別 | Skill | 什麼時候用 |
 |---|---|---|
@@ -162,6 +162,7 @@ claude plugin uninstall nuwa-tw@kami
 | 規劃 | `/expand-states` | 「展開狀態」「有哪些狀況」 |
 | 規劃 | `/to-batches` | 「拆批次」「拆工單」 |
 | 規劃 | `prototype` | 「做原型」「做幾種版本比較」 |
+| 審查 | `design-critique` | 「審設計」「這個畫面怎麼樣」「幫我挑毛病」 |
 | 規劃 | `/wayfinder` | 方向還很模糊的大專案 |
 | 規劃 | `/to-questionnaire` | 答案在別人腦中，寫問卷給對方 |
 | 審查 | `/plan-review` | 「審核」「對照計畫審查」 |

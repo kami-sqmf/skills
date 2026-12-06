@@ -301,6 +301,7 @@
 
 | 工具 | 什麼時候用 |
 |---|---|
+| `design-critique` | 審網頁、截圖、簡報、海報或 Canva 的設計，五個面向逐一看，最後用提問卡勾要修哪些 |
 | `prototype` | 有設計問題光靠討論答不出來時，寫一個用完就丟的原型 |
 | `/handoff` | 換工具、換資料夾、交給別人，或在階段中途拆出支線 |
 | `/wait-what` | 看不懂 AI 剛剛說什麼時，請它用白話和詞彙表重講 |
@@ -334,6 +335,7 @@
 | `expand-states` | **新增** | 見 4.4 |
 | `brainstorm` | **新增**（已完成） | 見 4.1 與 `docs/kami/BRAINSTORM-RESEARCH.md` |
 | `explain` | **新增**（已完成） | 見 4.1 |
+| `design-critique` | Anthropic 的 `design-critique` plugin | 對使用者改用繁體中文；加入 HTML 實際渲染、簡報與 Canva、中文排版；結尾用提問卡勾要修的項目；清單只當提醒，重點由模型判斷 |
 | `to-batches` | `to-tickets` | 改名；加入排序原則；工單放 `docs/plans/<功能>/tickets/` |
 | `implement`、`implement-plan` | `implement`、`implement-spec` | `implement-spec` 改名；每批五步；拿掉自動 commit；代理依專案層分工 |
 | `tdd` | 原版 | 狀況清單取代「先確認要測哪些介面」；介面類允許離線重播測試 |

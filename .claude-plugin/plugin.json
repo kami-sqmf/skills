@@ -1,6 +1,6 @@
 {
   "name": "kami",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Kami's agent workflow: planning, capped review, results reports and retros.",
   "author": {
     "name": "KamiSQMF"
@@ -36,6 +36,7 @@
     "./skills/engineering/wizard",
     "./skills/productivity/askme",
     "./skills/productivity/brainstorm",
+    "./skills/productivity/design-critique",
     "./skills/productivity/explain",
     "./skills/productivity/grilling",
     "./skills/productivity/handoff",
