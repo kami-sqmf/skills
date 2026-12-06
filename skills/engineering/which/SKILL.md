@@ -1,7 +1,6 @@
 ---
 name: which
 description: Ask which skill or flow fits your situation right now. A router over the user's skills, organised by the four parts of the workflow. Use when the user types /which or says "我該用哪個", "下一步要做什麼", "用哪個 skill".
-disable-model-invocation: true
 ---
 
 # Which
@@ -45,7 +44,7 @@ Around the main road:
 
 ## Other starting points
 
-- **Something is broken and resists a first look** → **`diagnosing-bugs`**: builds a command that goes red on this bug before any theory, then fixes with a regression test. Follow with `/retro`.
+- **Something is broken and resists a first look** → **`fix-bug`**: builds a command that goes red on this bug before any theory, then fixes with a regression test. Follow with `/retro`.
 - **Issues someone else opened** → **`/triage`**.
 - **A message from the agent didn't land** → **`/wait-what`**: re-explains in plain words with the glossary's terms.
 - **Learning a concept over several sessions** → **`/teach`**.

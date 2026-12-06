@@ -1,6 +1,6 @@
 ---
 name: writing-shape
-description: "Writing, exploit: shape raw material into an article, paragraph by paragraph. Also use when the user says \"整理成文章\", \"一段一段寫\"."
+description: "Writing, exploit: shape raw material into an article, paragraph by paragraph. Use when the user types /writing-shape."
 disable-model-invocation: true
 ---
 

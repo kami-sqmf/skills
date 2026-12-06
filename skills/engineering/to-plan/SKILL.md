@@ -1,6 +1,6 @@
 ---
 name: to-plan
-description: "Turn the current conversation, research and decisions into a plan document at docs/plans/{feature}/plan.md: no interview, just synthesis of what has already been discussed. Use when the user types /to-plan or says \"寫計畫\", \"寫一份實作計畫\", \"整理成規劃\"."
+description: "Turn the current conversation, research and decisions into a plan document at docs/plans/{feature}/plan.md: no interview, just synthesis of what has already been discussed. Use when the user types /to-plan."
 disable-model-invocation: true
 ---
 

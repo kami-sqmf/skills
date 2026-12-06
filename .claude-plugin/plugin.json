@@ -1,6 +1,6 @@
 {
   "name": "kami",
-  "version": "1.0.7",
+  "version": "1.1.0",
   "description": "Kami's agent workflow: planning, capped review, results reports and retros.",
   "author": {
     "name": "KamiSQMF"
@@ -15,14 +15,14 @@
   ],
   "skills": [
     "./skills/engineering/codebase-design",
-    "./skills/engineering/diagnosing-bugs",
+    "./skills/engineering/fix-bug",
     "./skills/engineering/domain-modeling",
     "./skills/engineering/expand-states",
     "./skills/engineering/health-check",
     "./skills/engineering/implement",
     "./skills/engineering/implement-plan",
     "./skills/engineering/plan-review",
-    "./skills/engineering/pr",
+    "./skills/engineering/pr-body",
     "./skills/engineering/prototype",
     "./skills/engineering/research",
     "./skills/engineering/retro",
@@ -44,7 +44,7 @@
     "./skills/productivity/to-questionnaire",
     "./skills/productivity/wait-what",
     "./skills/productivity/writing-beats",
-    "./skills/productivity/writing-for-agents",
+    "./skills/productivity/agent-docs",
     "./skills/productivity/writing-fragments",
     "./skills/productivity/writing-shape",
     "./skills/personal/chinese-documentation",

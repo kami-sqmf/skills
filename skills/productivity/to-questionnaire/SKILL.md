@@ -1,6 +1,6 @@
 ---
 name: to-questionnaire
-description: Turn a decision you can't fully answer into a questionnaire for someone else to fill in. Also use when the user says "做問卷", "幫我問某人", "整理要問對方的問題".
+description: "Turn a decision you can't fully answer into a questionnaire for someone else to fill in. Use when the user types /to-questionnaire."
 disable-model-invocation: true
 ---
 

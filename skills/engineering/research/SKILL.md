@@ -1,6 +1,6 @@
 ---
 name: research
-description: Investigate questions against high-trust primary sources with a round of parallel research agents, and capture the findings as cited Markdown files in the repo. Use when the user wants a topic researched, says "深入研究", "調查", "查一下", "分析利弊", "提更好的方式", or when docs, specs, licences, prices or repo facts need gathering before a decision.
+description: "Investigate questions against high-trust primary sources with a round of parallel research agents, and capture the findings as cited Markdown files in the repo. Use when the user wants a topic researched, says \"深入研究\", \"調查\", \"分析利弊\", \"提更好的方式\", or when docs, specs, licences, prices or repo facts need gathering before a decision."
 ---
 
 Talk to the user in Traditional Chinese. You coordinate and synthesise; the research agents do the reading. Start every agent with a fresh context window and run them in the background, so you keep working while they read.

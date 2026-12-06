@@ -18,11 +18,11 @@
 ## Model-invoked
 
 - **[codebase-design](./codebase-design/SKILL.md)**: Shared vocabulary for designing deep modules.
-- **[diagnosing-bugs](./diagnosing-bugs/SKILL.md)**: Diagnosis loop for hard bugs and performance regressions.
+- **[fix-bug](./fix-bug/SKILL.md)**: Diagnosis loop for hard bugs and performance regressions.
 - **[domain-modeling](./domain-modeling/SKILL.md)**: Build and sharpen a project's domain model.
 - **[expand-states](./expand-states/SKILL.md)**: Before implementation, list every situation each feature in a plan will meet, how to detect it, what the app does and how it falls back, and pair each situation with a test or offline fixture.
 - **[plan-review](./plan-review/SKILL.md)**: Review a batch of changes against the plan and the repo's standards without endless fix loops: one agent finds issues along two axes (follows the standards, follows the plan), a second judges each finding into 必修 / 建議 / 小毛病, and only 必修 blocks.
-- **[pr](./pr/SKILL.md)**: Use when writing a PR body.
+- **[pr-body](./pr-body/SKILL.md)**: Use when writing a PR body.
 - **[prototype](./prototype/SKILL.md)**: Build a throwaway prototype to answer a design question.
 - **[research](./research/SKILL.md)**: Investigate questions against high-trust primary sources with a round of parallel research agents, and capture the findings as cited Markdown files in the repo.
 - **[tdd](./tdd/SKILL.md)**: Test-driven development.

@@ -1,6 +1,6 @@
 ---
 name: writing-beats
-description: Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it. Also use when the user says "排文章節奏", "一個段落一個段落往下選".
+description: "Writing, exploit: assemble raw material into a journey of beats, grounding each term before a beat leans on it. Use when the user types /writing-beats."
 disable-model-invocation: true
 ---
 

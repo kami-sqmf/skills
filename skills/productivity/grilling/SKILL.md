@@ -1,6 +1,6 @@
 ---
 name: grilling
-description: Interview the user about a plan, decision, or idea until every branch of the design tree is resolved, asking only the decisions that are theirs, through question cards. Use when the user wants to stress-test their thinking, says "訪談我", "Interview me", "確認想法一致", or uses any 'grill' trigger phrase.
+description: "The question-card interview engine that askme, health-check, triage and wayfinder call: walks the design tree until every decision that is the user's is resolved. When the user asks to be interviewed, load askme instead; it calls this skill."
 ---
 
 Interview the user until you reach a shared understanding. Talk to them in Traditional Chinese. Map the work as a **design tree**: every decision branches into the decisions that hang off it.

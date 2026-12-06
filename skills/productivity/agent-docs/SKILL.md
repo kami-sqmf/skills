@@ -1,5 +1,5 @@
 ---
-name: writing-for-agents
+name: agent-docs
 description: Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.
 ---
 

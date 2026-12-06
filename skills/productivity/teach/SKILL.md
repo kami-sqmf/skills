@@ -1,6 +1,6 @@
 ---
 name: teach
-description: Teach the user a new skill or concept, within this workspace. Also use when the user says "教我", "我想學", "帶我學".
+description: "Teach the user a new skill or concept over several sessions, within this workspace. Use when the user types /teach."
 disable-model-invocation: true
 argument-hint: "What would you like to learn about?"
 ---

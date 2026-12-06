@@ -1,6 +1,6 @@
 ---
 name: writing-fragments
-description: "Writing, explore: mine raw fragments, no structure yet. Also use when the user says \"寫文章\", \"蒐集素材\", \"先把想法倒出來\"."
+description: "Writing, explore: mine raw fragments, no structure yet. Use when the user types /writing-fragments."
 disable-model-invocation: true
 ---
 

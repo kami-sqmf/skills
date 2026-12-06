@@ -1,6 +1,6 @@
 ---
 name: health-check
-description: Scan a codebase for deepening opportunities, present them as a visual HTML report, then interview through whichever one the user picks. Never changes code. Use when the user types /health-check or says "健康檢查", "架構檢查", "怎麼讓這次改動變簡單", or before a big build from /to-plan.
+description: "Scan a codebase for deepening opportunities, present them as a visual HTML report, then interview through whichever one the user picks. Never changes code. Use when the user types /health-check, or when /to-plan runs it before a big build."
 disable-model-invocation: true
 ---
 

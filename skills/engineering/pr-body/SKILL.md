@@ -1,5 +1,5 @@
 ---
-name: pr
+name: pr-body
 description: "Use when writing a PR body. Also use when the user says \"開 PR\", \"寫 PR 說明\"."
 metadata:
   credits:

@@ -26,7 +26,7 @@
             ┌──────────── 匝道 ────────────┐
             │ 超大模糊專案 → /wayfinder     │
             │ 別人開的 issue → /triage      │
-            │ 難纏 bug → diagnosing-bugs   │
+            │ 難纏 bug → fix-bug           │
             └──────────────┬───────────────┘
                            ▼
  對齊 ──► 研究 ──► 規劃 ──► 展開狀態 ──► 拆批次 ──► 每批一輪 ──► 回顧
@@ -308,7 +308,7 @@
 | `/health-check` | 有空時跑，或大工程開工前跑；產出 HTML 報告，列出程式碼可以改善的地方與前後對照圖，挑一個再回到 `/askme` |
 | `/to-questionnaire` | 卡在別人腦中的資訊時，產生一份問卷給對方填 |
 | `wizard` | 只能人工做的步驟（金鑰、DNS、主控台），做成一步步帶你走的腳本 |
-| `pr` | 開 PR 時的內文格式：最小的視覺說明、前後對照證據、可否回頭 |
+| `pr-body` | 開 PR 時的內文格式：最小的視覺說明、前後對照證據、可否回頭 |
 | `/teach` | 跨多次對話學一個新概念 |
 | `/triage` | 處理別人開的 issue |
 
@@ -327,7 +327,7 @@
 | Skill | 來源 | 改動 |
 |---|---|---|
 | `setup-project` | `setup-matt-pocock-skills` | 改名；加入專案層 `workflow.md`（檢查、實測、部署、代理權重） |
-| `grilling` | 原版 | 改用提問卡；決定分流（技術取捨自己定） |
+| `grilling` | 原版 | 改用提問卡；決定分流（技術取捨自己定）；只給其他 skill 呼叫，「訪談我」一律走 `askme` |
 | `askme` | `grill-with-docs`＋`grill-me` | 改名並合併：在 repo 裡就順便寫詞彙表和 ADR，不在 repo 裡就只訪談 |
 | `domain-modeling` | 原版 | 定案清單分「使用者定」與「主代理自定」 |
 | `research` | 原版 | 多代理、輪次、六項提示 |
@@ -347,7 +347,7 @@
 | `retro` | 原版 | 輸出加上記憶與實測文件 |
 | `wizard` | 原版 | 加提問卡與繁中；Windows 上透過 Git Bash 執行（暫不另寫 PowerShell 版） |
 | `writing-fragments`、`writing-shape`、`writing-beats` | Matt 測試中的版本 | 選擇點改用提問卡；對使用者用繁體中文。`writing-fragments` 蒐集素材，再從 `writing-shape`（逐段寫）或 `writing-beats`（逐個節奏寫）擇一 |
-| 其他（`handoff`、`wait-what`、`prototype`、`pr`、`teach`、`triage`、`to-questionnaire`、`diagnosing-bugs`、`wayfinder`、`codebase-design`、`writing-for-agents`） | 原版 | 只加「對使用者用繁體中文」 |
+| 其他（`handoff`、`wait-what`、`prototype`、`pr-body`、`teach`、`triage`、`to-questionnaire`、`fix-bug`、`wayfinder`、`codebase-design`、`agent-docs`） | 原版 | 只加「對使用者用繁體中文」 |
 
 不收：`chief-of-staff`（wiki 跟記憶重複、名稱已改會失效、定期回顧耗 Token）、`claude-handoff`（跟 app 內建的開新 session 重複）、`loop-me`、`software-factory`、TypeScript 工具與 Matt 課程專用工具。`chief-of-staff` 的「記歷史、不記現在」（每條附日期或 commit，舊的標成被取代）併進定案清單的寫法。`git-guardrails-claude-code` 會改 Claude Code 設定，另外決定。
 

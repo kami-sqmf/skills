@@ -152,39 +152,40 @@ claude plugin uninstall nuwa-tw@kami
 <details>
 <summary><b>35 個 skill</b></summary>
 
-| 類別 | Skill | 什麼時候用 |
-|---|---|---|
-| 規劃 | `/askme` | 「訪談我」「確認想法一致再開工」 |
-| 規劃 | `brainstorm` | 「Brainstorm 一下」「有什麼點子」 |
-| 規劃 | `explain` | 「展開說明」「詳細講」「圖解」 |
-| 規劃 | `research` | 「深入研究」「分析利弊」 |
-| 規劃 | `/to-plan` | 「寫計畫」「寫一份實作計畫」 |
-| 規劃 | `/expand-states` | 「展開狀態」「有哪些狀況」 |
-| 規劃 | `/to-batches` | 「拆批次」「拆工單」 |
-| 規劃 | `prototype` | 「做原型」「做幾種版本比較」 |
-| 審查 | `design-critique` | 「審設計」「這個畫面怎麼樣」「幫我挑毛病」 |
-| 規劃 | `/wayfinder` | 方向還很模糊的大專案 |
-| 規劃 | `/to-questionnaire` | 答案在別人腦中，寫問卷給對方 |
-| 審查 | `/plan-review` | 「審核」「對照計畫審查」 |
-| 實作 | `/implement-plan` | 「完成計畫」「開工」 |
-| 實作 | `/implement` | 做一張工單或一小段工作 |
-| 實作 | `tdd` | 先寫失敗的測試再實作 |
-| 實作 | `diagnosing-bugs` | 「怎麼又壞了」「找出問題並修正」 |
-| 實作 | `pr` | 「開 PR」「寫 PR 說明」 |
-| 實作 | `wizard` | 只能人工做的步驟（金鑰、DNS、主控台） |
-| 改進 | `/retro` | 「回顧」「下次怎麼改進」 |
-| 改進 | `/health-check` | 「健康檢查」「怎麼讓這次改動變簡單」 |
-| 其他 | `/which` | 不知道用哪個指令 |
-| 其他 | `/setup-project` | 第一次在某個專案用 |
-| 其他 | `/handoff` | 交接給新的對話或別人 |
-| 其他 | `/wait-what` | 看不懂剛剛那段，請它講白話 |
-| 其他 | `/teach` | 跨多次對話學一個新概念 |
-| 其他 | `/triage` | 整理別人開的 issue |
-| 寫作 | `writing-fragments`、`writing-shape`、`writing-beats` | 寫文章：蒐集素材，再逐段或逐個節奏寫 |
-| 個人 | `codex-subagents` | 派 Codex 子代理，自動選最新的 Sol 與 Astra 模型 |
-| 個人 | `chinese-documentation` | 繁體中文寫作規範，含兩岸用語與 AI 腔 |
-| 底層 | `grilling`、`domain-modeling`、`codebase-design`、`writing-for-agents` | 其他 skill 會自動用到，不用直接呼叫 |
+說出「什麼時候用」欄裡的話，標「說了就會用」的 skill 會自己啟動；標「打指令」的只有打 `/指令` 才會啟動，這些多半是一次會動很多東西的流程。
 
+| 類別 | Skill | 怎麼啟動 | 什麼時候用 |
+|---|---|---|---|
+| 規劃 | `askme` | 說了就會用 | 「訪談我」「確認想法一致再開工」 |
+| 規劃 | `brainstorm` | 說了就會用 | 「Brainstorm 一下」「有什麼點子」 |
+| 規劃 | `explain` | 說了就會用 | 「展開說明」「詳細講」「圖解」 |
+| 規劃 | `research` | 說了就會用 | 「深入研究」「分析利弊」 |
+| 規劃 | `/to-plan` | 打指令 | 把討論、研究與決定寫成規劃文件 |
+| 規劃 | `expand-states` | 說了就會用 | 「展開狀態」「有哪些狀況」 |
+| 規劃 | `/to-batches` | 打指令 | 把規劃拆成有先後順序的工單 |
+| 規劃 | `prototype` | 說了就會用 | 「做原型」「做幾種版本比較」 |
+| 規劃 | `/wayfinder` | 打指令 | 方向還很模糊的大專案 |
+| 規劃 | `/to-questionnaire` | 打指令 | 答案在別人腦中，寫問卷給對方 |
+| 審查 | `plan-review` | 說了就會用 | 「審核」「對照計畫審查」 |
+| 審查 | `design-critique` | 說了就會用 | 「審設計」「這個畫面怎麼樣」「幫我挑毛病」 |
+| 實作 | `/implement-plan` | 打指令 | 一次做完整份規劃 |
+| 實作 | `/implement` | 打指令 | 做一張工單或一小段工作 |
+| 實作 | `tdd` | 說了就會用 | 先寫失敗的測試再實作 |
+| 實作 | `fix-bug` | 說了就會用 | 「怎麼又壞了」「找出問題並修正」「除錯」 |
+| 實作 | `pr-body` | 說了就會用 | 「寫 PR 說明」 |
+| 實作 | `wizard` | 說了就會用 | 只能人工做的步驟（金鑰、DNS、主控台） |
+| 改進 | `/retro` | 打指令 | 做完一輪後回顧，挑下次的改進 |
+| 改進 | `/health-check` | 打指令 | 找出程式碼可以更好改的地方 |
+| 其他 | `which` | 說了就會用 | 「我該用哪個」「下一步要做什麼」 |
+| 其他 | `/setup-project` | 打指令 | 第一次在某個專案用 |
+| 其他 | `handoff` | 說了就會用 | 「交接」「換一個 session 接手」 |
+| 其他 | `wait-what` | 說了就會用 | 「看不懂」「講白話一點」 |
+| 其他 | `/teach` | 打指令 | 跨多次對話學一個新概念 |
+| 其他 | `/triage` | 打指令 | 整理別人開的 issue |
+| 寫作 | `/writing-fragments`、`/writing-shape`、`/writing-beats` | 打指令 | 寫文章：蒐集素材，再逐段或逐個節奏寫 |
+| 個人 | `codex-subagents` | 說了就會用 | 派 Codex 子代理，自動選最新的 Sol 與 Astra 模型 |
+| 個人 | `chinese-documentation` | 說了就會用 | 繁體中文寫作規範，含兩岸用語與 AI 腔 |
+| 底層 | `grilling`、`domain-modeling`、`codebase-design`、`agent-docs` | 其他 skill 會用到 | 不用直接呼叫；要被訪談請說「訪談我」，會走 `askme` |
 </details>
 
 ## 文件

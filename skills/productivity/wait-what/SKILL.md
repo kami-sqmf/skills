@@ -1,7 +1,6 @@
 ---
 name: wait-what
-description: "Stop. That last message did not land: re-pitch it. Also use when the user says \"看不懂\", \"什麼意思\", \"講白話一點\", \"wait what\"."
-disable-model-invocation: true
+description: "Re-pitch your last message in plainer words, with the context the user is missing. Use when the user types /wait-what, or says \"看不懂\", \"什麼意思\", \"講白話一點\", \"wait what\" about your last message."
 ---
 
 Talk to the user in Traditional Chinese.

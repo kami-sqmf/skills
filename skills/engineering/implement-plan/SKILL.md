@@ -1,6 +1,6 @@
 ---
 name: implement-plan
-description: "Implement a whole plan from /to-plan and /to-batches in one run: batch by batch, parallel implementer subagents across the ready tickets, a capped review, checks and live tests, and an HTML results report after every batch. Use when the user types /implement-plan or says \"完成計畫\", \"把計畫做完\", \"開工\"."
+description: "Implement a whole plan from /to-plan and /to-batches in one run: batch by batch, parallel implementer subagents across the ready tickets, a capped review, checks and live tests, and an HTML results report after every batch. Use when the user types /implement-plan."
 disable-model-invocation: true
 ---
 

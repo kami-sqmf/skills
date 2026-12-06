@@ -1,6 +1,6 @@
 ---
 name: implement
-description: "Implement one ticket or a small piece of work from a plan, in this context window, driving tdd and closing with /plan-review and a results report. Use when the user types /implement, says \"做這張工單\", \"實作這個\", or passes a single ticket."
+description: "Implement one ticket or a small piece of work from a plan, in this context window, driving tdd and closing with /plan-review and a results report. Use when the user types /implement, optionally passing a single ticket."
 disable-model-invocation: true
 ---
 

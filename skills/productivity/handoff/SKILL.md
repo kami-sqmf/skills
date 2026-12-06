@@ -1,8 +1,7 @@
 ---
 name: handoff
-description: Compact the current conversation into a handoff document for another agent to pick up. Also use when the user says "交接", "換一個 session 接手", "handoff".
+description: "Compact the current conversation into a handoff document for another agent, tool, folder or person to pick up. Use when the user types /handoff or says \"交接\", \"換一個 session 接手\", \"handoff\"."
 argument-hint: "What will the next session be used for?"
-disable-model-invocation: true
 ---
 
 Talk to the user in Traditional Chinese.
