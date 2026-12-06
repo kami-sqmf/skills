@@ -16,7 +16,7 @@
       "source": "./plugins/nuwa-tw",
       "description": "女媧（台灣版）：把人物或主題的思考方式蒸餾成可執行的 Skill，含反向推導與驗證。可單獨安裝與移除。",
       "category": "productivity",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "author": {
         "name": "KamiSQMF"
       },

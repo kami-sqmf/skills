@@ -28,7 +28,7 @@ claude plugin install nuwa-tw@kami
 | `SKILL.md` | 主流程：定題、先驗快照、採集與封存、提煉、成形、驗證 |
 | `references/` | 各階段的操作手冊 |
 | `scripts/` | 調研摘要、品質檢查、字幕轉換腳本 |
-| `examples/` | 費曼、芒格、Paul Graham 三個範例 |
+| `examples/` | 費曼、芒格、Paul Graham 三個人物範例，加上商業分析團隊（商周、胡采蘋節目）一個主題範例 |
 
 ## 授權
 
