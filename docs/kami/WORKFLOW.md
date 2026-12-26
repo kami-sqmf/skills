@@ -308,6 +308,7 @@
 | `/health-check` | 有空時跑，或大工程開工前跑；產出 HTML 報告，列出程式碼可以改善的地方與前後對照圖，挑一個再回到 `/askme` |
 | `/to-questionnaire` | 卡在別人腦中的資訊時，產生一份問卷給對方填 |
 | `wizard` | 只能人工做的步驟（金鑰、DNS、主控台），做成一步步帶你走的腳本 |
+| `talk-script`、`talk-slides` | 上台報告：先有研究，再寫講稿，最後做簡報；缺哪一段就從哪一段開始 |
 | `pr-body` | 開 PR 時的內文格式：最小的視覺說明、前後對照證據、可否回頭 |
 | `/teach` | 跨多次對話學一個新概念 |
 | `/triage` | 處理別人開的 issue |
@@ -344,6 +345,7 @@
 | `plan-review` | `code-review` | 改名，避免跟內建 `code-review` 衝突 |
 | `codex-subagents` | 使用者自己的（`skills/personal/`） | 模型依角色自動選最新；補 Linux、Mac 用法；機器細節移到 references |
 | `chinese-documentation` | 使用者自己的（`skills/personal/`） | 加兩岸用語、AI 腔、回覆規範；範本移到 references |
+| `talk-script`、`talk-slides` | **新增**（`skills/personal/`） | 上台報告分三部分：研究沿用 `nuwa-tw` 的分析框架或 `research`，再寫稿、做簡報；過去三份簡報放 references，只用來比較，不當範本 |
 | `retro` | 原版 | 輸出加上記憶與實測文件 |
 | `wizard` | 原版 | 加提問卡與繁中；Windows 上透過 Git Bash 執行（暫不另寫 PowerShell 版） |
 | `writing-fragments`、`writing-shape`、`writing-beats` | Matt 測試中的版本 | 選擇點改用提問卡；對使用者用繁體中文。`writing-fragments` 蒐集素材，再從 `writing-shape`（逐段寫）或 `writing-beats`（逐個節奏寫）擇一 |

@@ -8,7 +8,7 @@
 
 [![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-d97757)](#安裝)
 [![Codex](https://img.shields.io/badge/Codex-plugin-000000)](#安裝)
-[![Skills](https://img.shields.io/badge/skills-35-46602f)](#指令一覽)
+[![Skills](https://img.shields.io/badge/skills-37-46602f)](#指令一覽)
 [![繁體中文](https://img.shields.io/badge/語言-繁體中文-a7c283)](global/CLAUDE.md)
 [![License](https://img.shields.io/badge/license-MIT-73482a)](LICENSE)
 
@@ -150,7 +150,7 @@ claude plugin uninstall nuwa-tw@kami
 ## 指令一覽
 
 <details>
-<summary><b>35 個 skill</b></summary>
+<summary><b>37 個 skill</b></summary>
 
 說出「什麼時候用」欄裡的話，標「說了就會用」的 skill 會自己啟動；標「打指令」的只有打 `/指令` 才會啟動，這些多半是一次會動很多東西的流程。
 
@@ -185,6 +185,8 @@ claude plugin uninstall nuwa-tw@kami
 | 寫作 | `/writing-fragments`、`/writing-shape`、`/writing-beats` | 打指令 | 寫文章：蒐集素材，再逐段或逐個節奏寫 |
 | 個人 | `codex-subagents` | 說了就會用 | 派 Codex 子代理，自動選最新的 Sol 與 Astra 模型 |
 | 個人 | `chinese-documentation` | 說了就會用 | 繁體中文寫作規範，含兩岸用語與 AI 腔 |
+| 個人 | `talk-script` | 說了就會用 | 「寫講稿」「上台要講什麼」：研究報告 → 主線 → 大綱 → 逐字稿 |
+| 個人 | `talk-slides` | 說了就會用 | 「做簡報」「改投影片」：每頁做幾個版本給你挑，再併成一份 |
 | 底層 | `grilling`、`domain-modeling`、`codebase-design`、`agent-docs` | 其他 skill 會用到 | 不用直接呼叫；要被訪談請說「訪談我」，會走 `askme` |
 </details>
 

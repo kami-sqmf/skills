@@ -1,6 +1,6 @@
 {
   "name": "kami",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Kami's agent workflow: planning, capped review, results reports and retros.",
   "author": {
     "name": "KamiSQMF"
@@ -48,6 +48,8 @@
     "./skills/productivity/writing-fragments",
     "./skills/productivity/writing-shape",
     "./skills/personal/chinese-documentation",
-    "./skills/personal/codex-subagents"
+    "./skills/personal/codex-subagents",
+    "./skills/personal/talk-script",
+    "./skills/personal/talk-slides"
   ]
 }

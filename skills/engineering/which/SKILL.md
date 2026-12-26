@@ -49,6 +49,7 @@ Around the main road:
 - **A message from the agent didn't land** → **`/wait-what`**: re-explains in plain words with the glossary's terms.
 - **Learning a concept over several sessions** → **`/teach`**.
 - **Writing an article** → **`writing-fragments`** to mine raw material, then **`writing-shape`** (paragraph by paragraph) or **`writing-beats`** (beat by beat).
+- **A class report or talk** → three parts: research (a `nuwa-tw` lens such as `biz-analysis-team-framework`, or **`research`**), then **`talk-script`**, then **`talk-slides`**. Start at whichever part is missing.
 - **A step only a human can do** (credentials, DNS, a third-party dashboard) → **`wizard`**.
 
 ## Between phases
